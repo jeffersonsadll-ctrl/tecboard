@@ -1,7 +1,8 @@
 import logoImg from './assets/logo.png'
-import bannerImg from './assets/banner.png'
 import CreateEventForm from './components/CreateEventForm'
+import Banner from './components/Banner'
 import './App.css'
+import ListaCards from './components/ListaCards'
 
 function App() {
   return (
@@ -11,15 +12,11 @@ function App() {
         <img src={logoImg} className="logo" alt="Tecboard" />
       </header>
 
-      <section className="hero" aria-label="Apresentação Tecboard">
-        <img
-          src={bannerImg}
-          className="banner"
-          alt="Seu hub de eventos de tecnologia"
-        />
-      </section>
+      <Banner />
 
       <CreateEventForm />
+
+      <ListaCards />
       
     </main>
   )
