@@ -27,8 +27,7 @@ function ListThemesArray() {
     { key: "4", label: "Inovação" },
     { key: "5", label: "Design" },
     { key: "6", label: "Marketing" },
-    { key: "7", label: "Inovação" },
-    { key: "8", label: "Negócios" }
+    { key: "7", label: "Negócios" }
   ]
 }
 
