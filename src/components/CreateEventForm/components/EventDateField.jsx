@@ -2,7 +2,7 @@ function EventDateField() {
   return (
     <label className="create-event__field">
       <span>Data do evento</span>
-      <input name="date" type="text" placeholder="XX/XX/XXXX" />
+      <input name="date" type="date" placeholder="XX/XX/XXXX" />
     </label>
   )
 }

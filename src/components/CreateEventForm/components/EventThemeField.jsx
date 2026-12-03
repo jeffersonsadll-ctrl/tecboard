@@ -12,16 +12,21 @@ function EventThemeField() {
 }
 
 function ListThemesOptions() {
-  const $listThemes = [
-    { value: "frontend", label: "Front-end" },
-    { value: "backend", label: "Back-end" },
-    { value: "data", label: "Dados" },
-    { value: "inovacao", label: "Inovação" }
-  ];
+  const $listThemes = ListThemesArray();
 
   return $listThemes.map((theme) => (
-    <option key={theme.value} value={theme.value}>{theme.label}</option>
+    <option key={theme.key} value={theme.key}>{theme.label}</option>
   ));
 }
 
+function ListThemesArray() {
+  return [
+    { key: "1", label: "Front-end" },
+    { key: "2", label: "Back-end" },
+    { key: "3", label: "Dados" },
+    { key: "4", label: "Inovação" }
+  ]
+}
+
 export default EventThemeField
+export { ListThemesArray }

@@ -1,10 +1,9 @@
 
 import './ListaCards.css'
-import listaJson from './lista_cards.json'
 
-function divCard(card, index) {
+function Card({ card }) {
   return (
-    <div key={index} className='card'>
+    <div className='card'>
       <img className="card-imagem" src={card.imagem} alt="" loading="lazy" />
       <div className="card-conteudo">
         <span className="card-tipo">{card.tipo}</span>
@@ -15,15 +14,14 @@ function divCard(card, index) {
   )
 }
 
-function ListaCards() {
-  return(
+function ListaCards({ lista }) {
+  return (
     <div className="lista-cards">
-      {listaJson.map((card, index) => (
-        divCard(card, index)
+      {lista.map((card, index) => (
+        <Card key={`${card.nome}-${card.data}-${index}`} card={card} />
       ))}
     </div>
   )
-
 }
 
 export default ListaCards
