@@ -2,43 +2,43 @@
   {
     "nome": "Arquitetura de APIs para o Ano Novo",
     "data": "2026-12-31",
-    "tipo": "back-end",
+    "tipo_key": "2",
     "imagem": "https://images.unsplash.com/photo-1467810563316-b5476525c0f9?auto=format&fit=crop&w=900&q=80"
   },
   {
     "nome": "Workshop de Desenvolvimento",
     "data": "2026-12-10",
-    "tipo": "inovacao",
+    "tipo_key": "4",
     "imagem": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"
   },
   {
     "nome": "Conferência de Tecnologia",
     "data": "2027-01-20",
-    "tipo": "front-end",
+    "tipo_key": "1",
     "imagem": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=900&q=80"
   },
   {
     "nome": "Interfaces Modernas com React",
     "data": "2027-02-05",
-    "tipo": "front-end",
+    "tipo_key": "1",
     "imagem": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=900&q=80"
   },
   {
     "nome": "Construindo APIs com Node.js",
     "data": "2027-02-12",
-    "tipo": "back-end",
+    "tipo_key": "2",
     "imagem": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=80"
   },
   {
     "nome": "Visualização de Dados na Prática",
     "data": "2027-02-19",
-    "tipo": "dados",
+    "tipo_key": "3",
     "imagem": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80"
   },
   {
     "nome": "Laboratório de Ideias Inovadoras",
     "data": "2027-02-26",
-    "tipo": "inovacao",
+    "tipo_key": "4",
     "imagem": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80"
   }
 ]

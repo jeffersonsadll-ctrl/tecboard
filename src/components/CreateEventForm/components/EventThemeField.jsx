@@ -24,7 +24,11 @@ function ListThemesArray() {
     { key: "1", label: "Front-end" },
     { key: "2", label: "Back-end" },
     { key: "3", label: "Dados" },
-    { key: "4", label: "Inovação" }
+    { key: "4", label: "Inovação" },
+    { key: "5", label: "Design" },
+    { key: "6", label: "Marketing" },
+    { key: "7", label: "Inovação" },
+    { key: "8", label: "Negócios" }
   ]
 }
 
