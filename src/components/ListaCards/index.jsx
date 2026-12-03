@@ -16,11 +16,13 @@ function Card({ card }) {
 
 function ListaCards({ lista }) {
   return (
-    <div className="lista-cards">
-      {lista.map((card, index) => (
-        <Card key={`${card.nome}-${card.data}-${index}`} card={card} />
-      ))}
-    </div>
+    <section className="container">
+      <div className="lista-cards">
+        {lista.map((card, index) => (
+          <Card key={`${card.nome}-${card.data}-${index}`} card={card} />
+        ))}
+      </div>
+    </section>
   )
 }
 
