@@ -17,13 +17,24 @@ function Card({ card }) {
 
 function ListaCards({ lista }) {
   return (
-    <section className="container">
-      <div className="lista-cards">
-        {lista.map((card, index) => (
-          <Card key={`${card.nome}-${card.data}-${index}`} card={card} />
-        ))}
-      </div>
-    </section>
+    <>
+      {ListThemesArray().map(theme => {
+        const cards = (lista || []).filter(card => card.tipo_key === theme.key)
+
+        if (cards.length === 0) return null
+
+        return (
+          <section className="container" key={theme.key}>
+            <h2>{theme.label}</h2>
+            <div className="lista-cards">
+              {cards.map((card, index) => (
+                <Card key={`${card.nome}-${card.data}-${index}`} card={card} />
+              ))}
+            </div>
+          </section>
+        )
+      })}
+    </>
   )
 }
 
